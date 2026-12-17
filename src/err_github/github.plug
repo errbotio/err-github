@@ -1,7 +1,12 @@
 [Core]
 Name = Github
-Module = github
+Module = err_github
 
 [Documentation]
 Description = bridge to github
 
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
