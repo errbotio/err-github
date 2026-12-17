@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "errbot-plugin-github"
 version = "0.1.0"
 description = "Errbot plugin to bridge GitHub webhook notifications to chatrooms."
+readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
 
